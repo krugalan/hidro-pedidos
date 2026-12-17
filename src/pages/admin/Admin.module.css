@@ -1108,6 +1108,95 @@
 }
 
 /* =============================================
+   Productos — tabla editable
+   ============================================= */
+
+.prodMasivo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 0.625rem 0.75rem;
+}
+
+.prodMasivo .inputPeque { width: 7rem; }
+
+.prodMasivoTitulo {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.prodGuardarBarra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: #fffbeb;
+  border: 1px solid #fcd34d;
+  border-radius: 0.75rem;
+  padding: 0.625rem 0.75rem;
+  font-size: 0.85rem;
+  color: #92400e;
+}
+
+.prodTablaWrap {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.875rem;
+  overflow-x: auto;
+}
+
+.prodTabla {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.prodTabla th {
+  text-align: left;
+  padding: 0.625rem 0.5rem;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.prodTabla td {
+  padding: 0.25rem 0.375rem;
+  border-bottom: 1px solid #f3f4f6;
+  vertical-align: middle;
+}
+
+.prodTabla tr:last-child td { border-bottom: none; }
+
+.prodCelda {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1.5px solid transparent;
+  border-radius: 0.375rem;
+  padding: 0.375rem 0.5rem;
+  font-size: 0.875rem;
+  color: #111;
+  background: transparent;
+}
+
+.prodCelda:hover { border-color: #e5e7eb; }
+.prodCelda:focus { outline: none; border-color: #16a34a; background: #fff; }
+.prodCeldaError, .prodCeldaError:hover { border-color: #dc2626; background: #fef2f2; }
+
+.prodFilaModificada td { background: #fffbeb; }
+.prodFilaInactiva .prodCelda { color: #9ca3af; }
+
+/* =============================================
    Bottom nav — solo mobile (oculto en desktop)
    ============================================= */
 
