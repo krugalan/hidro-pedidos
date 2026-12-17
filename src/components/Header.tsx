@@ -11,7 +11,7 @@ const fechaLarga = (iso: string) =>
     weekday: "long", day: "numeric", month: "long",
   });
 
-export function Header({ nombreCosecha, fechasEntrega }: Props) {
+export function Header({ fechasEntrega }: Props) {
   const cliente = getCliente();
   const primerNombre = cliente?.nombre?.trim().split(" ")[0];
 
@@ -20,9 +20,6 @@ export function Header({ nombreCosecha, fechasEntrega }: Props) {
       <p className={styles.saludo}>
         {primerNombre ? `Hola, ${primerNombre} 👋` : "Hidro Pinamar"}
       </p>
-      {nombreCosecha && (
-        <p className={styles.cosecha}>{nombreCosecha}</p>
-      )}
       {fechasEntrega && fechasEntrega.length === 1 && (
         <p className={styles.fecha}>Entrega el {fechaLarga(fechasEntrega[0])}</p>
       )}
